@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" />
 </p>
 
-# 🛡️ FINTECHAI — AI Behavioral Fraud Detection Platform
+# 🛡️ FINTECH — AI Behavioral Fraud Detection Platform
 
 > *An AI behavioral fraud detection platform that learns user transaction patterns and flags suspicious digital payments in real time with explainable insights.*
 
